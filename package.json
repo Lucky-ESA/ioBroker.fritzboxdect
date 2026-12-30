@@ -22,7 +22,7 @@
         "node": ">= 22"
     },
     "dependencies": {
-        "@iobroker/adapter-core": "^3.4.3",
+        "@iobroker/adapter-core": "^3.5.0",
         "axios": "^1.20.0",
         "entities": "^8.0.0",
         "https": "^1.0.0",
